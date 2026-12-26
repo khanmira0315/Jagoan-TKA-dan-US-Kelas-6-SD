@@ -1,0 +1,6 @@
+{
+  "name": "Jagoan TKA",
+  "description": "Game kuis interaktif persiapan TKA dan Ujian Sekolah Kelas 6 SD/MI dengan 800 soal lengkap dan pembahasan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

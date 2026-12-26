@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Jagoan TKA</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_map">Peta Level</string>
+    <string name="nav_trophy">Prestasi</string>
+    <string name="mode_tka_title">Arena TKA</string>
+    <string name="mode_tka_sub">Bahasa Indonesia &amp; Matematika</string>
+    <string name="mode_us_title">Simulasi US</string>
+    <string name="mode_us_sub">Ujian 8 mapel lengkap</string>
+    <string name="mode_sprint_title">Tantangan Kilat</string>
+    <string name="mode_sprint_sub">60 detik • 3 nyawa</string>
+    <string name="mode_practice_title">Latihan Santai</string>
+    <string name="mode_practice_sub">Tanpa timer • langsung bahas</string>
+</resources>
